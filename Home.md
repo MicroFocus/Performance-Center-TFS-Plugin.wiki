@@ -16,5 +16,9 @@ Install the Performance Center Testing Extension
 
 Launch and execute a Performance Center test from TFS build process’s task:
 * Go to the build definition of your TFS collection and add the Performance Center task.
+![Task configuration](https://github.com/MicroFocus/PerformanceCenter-TFS-Plugin/blob/master/PC.TFS.BuildTask/resources/screenshots/PCTestExecutionTaskConfiguration.png)
 * Provide the required input to the Performance Center task. To avoid conflicts with the way TFS manage secret input, this task does minimal validations to the input and it is therefore under end-user’s responsibility to make sure the input is correct.
 * Run the Build.
+![Build running](https://github.com/MicroFocus/PerformanceCenter-TFS-Plugin/blob/master/PC.TFS.BuildTask/resources/screenshots/PCTestExecutionTaskRunning.png)
+* Review the reports from the artifact.
+![Task report in build artifact](https://github.com/MicroFocus/PerformanceCenter-TFS-Plugin/blob/master/PC.TFS.BuildTask/resources/screenshots/PCTestExecutionTaskResult.png)
