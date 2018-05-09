@@ -19,10 +19,10 @@
 * **`Proxy URL`**: Add your local proxy in the format http(s)://(host):(port#), or leave empty if not using a local proxy.
 * **`Proxy user name`**: If you use a proxy, enter the user name.
 * **`Proxy password`**: If you use a proxy that requires authentication, enter the password. Note: You can create a variable of type secret in the TFS build to store the password, and specify the variable to avoid exposing a password in the build configuration. For example, '$(ProxyPassword)').
-* **`Post Run Action`**: Choose an action to perform when the run is finished: “Collate Results”, “Collate and Analyze”, or “Do Not Collate”.
+* **`Post Run Action`**: Choose an action to perform when the run is finished: `Collate Results`, `Collate and Analyze` (default and recommended value), or `Do Not Collate`.
 * **`Trending`**: (Available only when Collate and Analyze is selected as the Post Run Action) Select a trend report option:
-     * **`Do Not Trend`**: No trend report is created.
-     * **`Use trend report associated with the test`**: If Auto Trending is selected in the Load Test, select this option to automatically publish trend results.
+     * **`Do Not Trend`**: No trend report is created (default value).
+     * **`Use trend report associated with the test`**: If Auto Trending is selected in the Load Test, select this option to automatically publish trend results (recommended if you have associated the Performance Test with an associated trend report).
      * **`Add run to trend report with ID`**: If you select this option, enter the trend report ID.
 * **`Timeslot Duration`**: Enter a duration for the Ad-Hoc timeslot. The minimum time is 30 minutes. Maximum: 480 hours
 * **`Use VUDs`**: Choose whether to use a Virtual User Day (VUD) license. This provides you with a specified number of Vusers (VUDs) that you can run an unlimited number of times within a 24 hour period. Before using this option, make sure that VUDs licenses are applied in your Performance Center environment.
