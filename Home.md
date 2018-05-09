@@ -24,7 +24,7 @@
      * **`Do Not Trend`**: No trend report is created.
      * **`Use trend report associated with the test`**: If Auto Trending is selected in the Load Test, select this option to automatically publish trend results.
      * **`Add run to trend report with ID`**: If you select this option, enter the trend report ID.
-* **`Timeslot Duration: Enter a duration for the Ad-Hoc timeslot. The minimum time is 30 minutes. Maximum: 480 hours
+* **`Timeslot Duration`**: Enter a duration for the Ad-Hoc timeslot. The minimum time is 30 minutes. Maximum: 480 hours
 * **`Use VUDs`**: Choose whether to use a Virtual User Day (VUD) license. This provides you with a specified number of Vusers (VUDs) that you can run an unlimited number of times within a 24 hour period. Before using this option, make sure that VUDs licenses are applied in your Performance Center environment.
 * **`Status according to SLA`**: Select this option to set the build-step status according to a predefined SLA (Service Level Agreement) configured within your performance test. If you do not select this option, the build-step will be labeled as "Passed" as long as no failures occurred.
 * **`Artifacts directory`**: Enter the path to the artifacts directory where the result files are stored.
