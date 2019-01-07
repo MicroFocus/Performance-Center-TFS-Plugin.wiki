@@ -27,6 +27,11 @@
 * **`Timeslot Duration`**: Enter a duration for the Ad-Hoc timeslot. The minimum time is 30 minutes. Maximum: 480 hours
 * **`Use VUDs`**: Choose whether to use a Virtual User Day (VUD) license. This provides you with a specified number of Vusers (VUDs) that you can run an unlimited number of times within a 24 hour period. Before using this option, make sure that VUDs licenses are applied in your Performance Center environment.
 * **`Status according to SLA`**: Select this option to set the build-step status according to a predefined SLA (Service Level Agreement) configured within your performance test. If you do not select this option, the build-step will be labeled as "Passed" as long as no failures occurred.
+* **`On Timeslot creation failure`**: If the timeslot cannot be created:
+     * **`Do not repeat`**: the task ends.
+     * **`Repeat with the following parameters`**: the task will try several times (according to the value set in the 'Number of attempts'parameter below) to recreate the timeslot to run the test. The task will wait a fixed delay (according to the value set to the 'Delay between attempts' parameter below) between each failing attempt and the next attempt.
+          **`Delay between attempts`**: Time (in minutes) to wait between a failed attempt and the next attempt (the minimum is 1 and the maximum is 10).
+          **`Number of attempts`**: How many attempts to run the test (the minimum is 2 and the maximum is 10).
 * **`Artifacts directory`**: Enter the path to the artifacts directory where the result files are stored.
 
 
