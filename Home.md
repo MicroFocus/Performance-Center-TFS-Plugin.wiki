@@ -30,8 +30,8 @@
 * **`On Timeslot creation failure`**: If the timeslot cannot be created:
      * **`Do not repeat`**: the task ends.
      * **`Repeat with the following parameters`**: the task will try several times (according to the value set in the 'Number of attempts'parameter below) to recreate the timeslot to run the test. The task will wait a fixed delay (according to the value set to the 'Delay between attempts' parameter below) between each failing attempt and the next attempt.
-          **`Delay between attempts`**: Time (in minutes) to wait between a failed attempt and the next attempt (the minimum is 1 and the maximum is 10).
-          **`Number of attempts`**: How many attempts to run the test (the minimum is 2 and the maximum is 10).
+          * **`Delay between attempts`**: Time (in minutes) to wait between a failed attempt and the next attempt (the minimum is 1 and the maximum is 10).
+          * **`Number of attempts`**: How many attempts to run the test (the minimum is 2 and the maximum is 10).
 * **`Artifacts directory`**: Enter the path to the artifacts directory where the result files are stored.
 
 
