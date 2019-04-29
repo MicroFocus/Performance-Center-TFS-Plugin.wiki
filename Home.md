@@ -1,15 +1,15 @@
-# Welcome to the Performance Center-TFS Plugin
+# Welcome to the Performance Center-Azure DevOps / TFS Plugin
 
-## Run a Performance Center Test task from Microsoft Team Foundation Server CI build process
+## Run a Performance Center Test task from Azure DevOps / Microsoft Team Foundation Server CI build process
 
-1. Go to the build definition of your TFS collection and add the Performance Center Test task.
+1. Go to the build definition of your Azure DevOps / TFS collection and add the Performance Center Test task.
 ![Adding Task](https://github.com/MicroFocus/PerformanceCenter-TFS-Plugin/blob/master/PC.TFS.BuildTask/resources/screenshots/PCTestExecutionTaskAddingTask.png)
-2. Provide the required input for the Performance Center Test task. To avoid conflicts with the way TFS manages secret input, this task performs minimal validations to ensure the input is correct.
+2. Provide the required input for the Performance Center Test task. To avoid conflicts with the way Azure DevOps / TFS manages secret input, this task performs minimal validations to ensure the input is correct.
 
 * **`Display Name`**: Enter a name to distinguish this build step from other steps.
 * **`PC server and port`**: Enter the hostname or IP address and port of a Performance Center server in the format: http(s)://(PCServer):(port). The default value being: http://mypcserver:80.
 * **`User name`**: Enter the user name required to connect to the Performance Center server.
-* **`Password`**: Enter the password required to connect to the Performance Center server. Note: You can create a variable of type secret in the TFS build to store the password, and specify the variable to avoid exposing a password in the build configuration. For example, '$(PCPassword)').
+* **`Password`**: Enter the password required to connect to the Performance Center server. Note: You can create a variable of type secret in the Azure DevOps / TFS build to store the password, and specify the variable to avoid exposing a password in the build configuration. For example, '$(PCPassword)').
 * **`Domain`**: Enter the Performance Center domain in which the test to run is stored.
 * **`Project`**: Enter the name of the Performance Center project in which the test to run is stored.
 * **`Test ID`**: Enter the Test ID. You can get the ID from “Performance Center” > “Test Management” > “Test Plan view”. Select your test and find the ID in the General Details: Test Name (Id).
@@ -18,7 +18,7 @@
      * **`Manual selection`**. Enter the Test Instance ID (available from “Performance Center” > “Test Management” > “Test Lab” > Performance Test Set view).
 * **`Proxy URL`**: Add your local proxy in the format http(s)://(host):(port#), or leave empty if not using a local proxy.
 * **`Proxy user name`**: If you use a proxy, enter the user name.
-* **`Proxy password`**: If you use a proxy that requires authentication, enter the password. Note: You can create a variable of type secret in the TFS build to store the password, and specify the variable to avoid exposing a password in the build configuration. For example, '$(ProxyPassword)').
+* **`Proxy password`**: If you use a proxy that requires authentication, enter the password. Note: You can create a variable of type secret in the Azure DevOps / TFS build to store the password, and specify the variable to avoid exposing a password in the build configuration. For example, '$(ProxyPassword)').
 * **`Post Run Action`**: Choose an action to perform when the run is finished: `Collate Results`, `Collate and Analyze` (default and recommended value), or `Do Not Collate`.
 * **`Trending`**: (Available only when Collate and Analyze is selected as the Post Run Action) Select a trend report option:
      * **`Do Not Trend`**: No trend report is created (default value).
