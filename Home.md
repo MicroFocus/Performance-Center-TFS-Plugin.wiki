@@ -1,4 +1,4 @@
-# Welcome to the Performance Center-Azure DevOps / TFS Plugin
+# Welcome to the Performance Center plugin for Azure DevOps / Microsoft Team Foundation Server
 
 ## Run a Performance Center Test task from Azure DevOps / Microsoft Team Foundation Server CI build process
 
